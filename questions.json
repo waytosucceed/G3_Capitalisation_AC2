@@ -1,0 +1,158 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which word should be capitalised in this sentence? \"the cat is sleeping.\"",
+    "options": ["cat", "sleeping", "the"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which of these is correct?",
+    "options": [
+      "i love to play football.",
+      "I love to play football.",
+      "i Love to play football."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which sentence is correct?",
+    "options": [
+      "my friend lives in tokyo.",
+      "My friend lives in tokyo.",
+      "My friend lives in Tokyo."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which option is correctly capitalised?",
+    "options": [
+      "amazon river",
+      "Amazon river",
+      "Amazon River"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Which sentence is correct?",
+    "options": [
+      "yesterday, we visited the Taj mahal.",
+      "Yesterday, we visited the Taj Mahal.",
+      "Yesterday, we visited the taj mahal."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Fill in the blank with the correctly capitalised word:<br> \"My name is ___.\"",
+    "options": ["arjun", "Arjun", "arJun"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which option fits correctly in the blank?<br> \"We went to ___ last year.\"",
+    "options": ["india", "INdia", "India"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Fill in the blank:<br> \"We are learning ___ today.\"",
+    "options": ["english", "English", "ENGLISH"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Fill in the blank:<br> \"___ is an important event in history.\"",
+    "options": ["world war ii", "World War II", "World war ii"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Fill in the blank: <br>\"My cousin lives in ___.\"",
+    "options": ["Canada", "canada", "CanaDa"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "The name of a country should always be capitalised.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "The first word in every sentence must be capitalised.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "\"School\" is always a proper noun.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "The names of days and months should be capitalised.",
+    "options": ["True", "False", "Only months"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "The word \"river\" is always capitalised.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Which family title is used correctly?",
+    "options": [
+      "My Aunt lives in Scotland.",
+      "I visited my aunt in Glasgow.",
+      "Tell Dad I’ll call him later."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Which geographical name is correct?",
+    "options": [
+      "river thames",
+      "The Alps mountains",
+      "The Indian Ocean"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Which sentence capitalises a language correctly?",
+    "options": [
+      "She studies French and german.",
+      "He speaks Mandarin and Arabic.",
+      "They learned spanish in school."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Which historical term is correct?",
+    "options": [
+      "The victorian era",
+      "The Industrial Revolution",
+      "The Stone age"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Which sentence capitalises a title correctly?",
+    "options": [
+      "professor Brown teaches biology.",
+      "The Queen of England visited Wales.",
+      "Mayor khan spoke at the event."
+    ],
+    "correct": 1
+  }
+]
